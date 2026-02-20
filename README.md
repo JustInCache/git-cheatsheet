@@ -1,40 +1,42 @@
-# Git Cheatsheet
+# 🚀 Git Cheatsheet
 
-A comprehensive, all-in-one reference for every Git command you'll ever need. Whether you're a beginner learning version control for the first time or a seasoned developer looking for a quick refresher, this cheatsheet covers everything — repository setup, branching strategies, history inspection, remote collaboration, undoing mistakes, rewriting history, and much more. Each section includes concise descriptions and a full hands-on practice scenario so you can learn by doing.
+A comprehensive, all-in-one reference for every Git command you'll ever need. Whether you're a beginner learning version control for the first time, a seasoned developer looking for a quick refresher, or preparing for a **DevOps / software engineering interview** — this is your quick guide. It covers repository setup, branching strategies, history inspection, remote collaboration, undoing mistakes, rewriting history, and much more. Each section includes concise descriptions and a full hands-on practice scenario so you can learn by doing.
 
----
-
-## Table of Contents
-
-1. [Setup & Configuration](#1-setup--configuration)
-2. [Creating Repositories](#2-creating-repositories)
-3. [Staging & Snapshots](#3-staging--snapshots)
-4. [Branching & Merging](#4-branching--merging)
-5. [Inspecting & Comparing](#5-inspecting--comparing)
-6. [Sharing & Updating (Remote)](#6-sharing--updating-remote)
-7. [Undoing Changes](#7-undoing-changes)
-8. [Rewriting History](#8-rewriting-history)
-9. [Stashing](#9-stashing)
-10. [Tagging](#10-tagging)
-11. [Cherry-Pick](#11-cherry-pick)
-12. [Submodules](#12-submodules)
-13. [Worktrees](#13-worktrees)
-14. [Bisect (Bug Hunting)](#14-bisect-bug-hunting)
-15. [Reflog (Safety Net)](#15-reflog-safety-net)
-16. [Patches](#16-patches)
-17. [Cleaning](#17-cleaning)
-18. [Archive & Bundle](#18-archive--bundle)
-19. [Blame & Annotate](#19-blame--annotate)
-20. [Hooks](#20-hooks)
-21. [Aliases](#21-aliases)
-22. [Practice Scenario](#22-practice-scenario)
-23. [Contributing](#23-contributing)
-24. [Buy Me a Coffee](#24-buy-me-a-coffee)
-25. [License](#25-license)
+⭐ **Star this repo** if you find it useful — it helps others discover it too!
 
 ---
 
-## 1. Setup & Configuration
+## 📑 Table of Contents
+
+1. [⚙️ Setup & Configuration](#1--setup--configuration)
+2. [📁 Creating Repositories](#2--creating-repositories)
+3. [📸 Staging & Snapshots](#3--staging--snapshots)
+4. [🌿 Branching & Merging](#4--branching--merging)
+5. [🔍 Inspecting & Comparing](#5--inspecting--comparing)
+6. [🌐 Sharing & Updating (Remote)](#6--sharing--updating-remote)
+7. [⏪ Undoing Changes](#7--undoing-changes)
+8. [✏️ Rewriting History](#8--rewriting-history)
+9. [📦 Stashing](#9--stashing)
+10. [🏷️ Tagging](#10--tagging)
+11. [🍒 Cherry-Pick](#11--cherry-pick)
+12. [📂 Submodules](#12--submodules)
+13. [🌳 Worktrees](#13--worktrees)
+14. [🐛 Bisect (Bug Hunting)](#14--bisect-bug-hunting)
+15. [🛟 Reflog (Safety Net)](#15--reflog-safety-net)
+16. [🩹 Patches](#16--patches)
+17. [🧹 Cleaning](#17--cleaning)
+18. [📦 Archive & Bundle](#18--archive--bundle)
+19. [🕵️ Blame & Annotate](#19--blame--annotate)
+20. [🪝 Hooks](#20--hooks)
+21. [⚡ Aliases](#21--aliases)
+22. [🧪 Practice Scenario](#22--practice-scenario)
+23. [🤝 Contributing](#23--contributing)
+24. [☕ Buy Me a Coffee](#24--buy-me-a-coffee)
+25. [📄 License](#25--license)
+
+---
+
+## 1. ⚙️ Setup & Configuration
 
 | Command | Description |
 |---------|-------------|
@@ -52,7 +54,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 2. Creating Repositories
+## 2. 📁 Creating Repositories
 
 | Command | Description |
 |---------|-------------|
@@ -67,7 +69,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 3. Staging & Snapshots
+## 3. 📸 Staging & Snapshots
 
 | Command | Description |
 |---------|-------------|
@@ -90,7 +92,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 4. Branching & Merging
+## 4. 🌿 Branching & Merging
 
 | Command | Description |
 |---------|-------------|
@@ -123,7 +125,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 5. Inspecting & Comparing
+## 5. 🔍 Inspecting & Comparing
 
 | Command | Description |
 |---------|-------------|
@@ -155,7 +157,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 6. Sharing & Updating (Remote)
+## 6. 🌐 Sharing & Updating (Remote)
 
 | Command | Description |
 |---------|-------------|
@@ -185,7 +187,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 7. Undoing Changes
+## 7. ⏪ Undoing Changes
 
 | Command | Description |
 |---------|-------------|
@@ -207,7 +209,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 8. Rewriting History
+## 8. ✏️ Rewriting History
 
 | Command | Description |
 |---------|-------------|
@@ -218,11 +220,11 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 | `git reflog` | View the reflog to recover lost commits |
 | `git reset --hard <reflog-entry>` | Recover to a reflog state |
 
-> **Warning**: Rewriting history on shared branches can cause problems for collaborators. Only rewrite history on local/feature branches.
+> ⚠️ **Warning**: Rewriting history on shared branches can cause problems for collaborators. Only rewrite history on local/feature branches.
 
 ---
 
-## 9. Stashing
+## 9. 📦 Stashing
 
 | Command | Description |
 |---------|-------------|
@@ -244,7 +246,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 10. Tagging
+## 10. 🏷️ Tagging
 
 | Command | Description |
 |---------|-------------|
@@ -262,7 +264,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 11. Cherry-Pick
+## 11. 🍒 Cherry-Pick
 
 | Command | Description |
 |---------|-------------|
@@ -275,7 +277,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 12. Submodules
+## 12. 📂 Submodules
 
 | Command | Description |
 |---------|-------------|
@@ -290,7 +292,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 13. Worktrees
+## 13. 🌳 Worktrees
 
 | Command | Description |
 |---------|-------------|
@@ -302,7 +304,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 14. Bisect (Bug Hunting)
+## 14. 🐛 Bisect (Bug Hunting)
 
 | Command | Description |
 |---------|-------------|
@@ -316,7 +318,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 15. Reflog (Safety Net)
+## 15. 🛟 Reflog (Safety Net)
 
 | Command | Description |
 |---------|-------------|
@@ -328,7 +330,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 16. Patches
+## 16. 🩹 Patches
 
 | Command | Description |
 |---------|-------------|
@@ -343,7 +345,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 17. Cleaning
+## 17. 🧹 Cleaning
 
 | Command | Description |
 |---------|-------------|
@@ -359,7 +361,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 18. Archive & Bundle
+## 18. 📦 Archive & Bundle
 
 | Command | Description |
 |---------|-------------|
@@ -373,7 +375,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 19. Blame & Annotate
+## 19. 🕵️ Blame & Annotate
 
 | Command | Description |
 |---------|-------------|
@@ -387,7 +389,7 @@ A comprehensive, all-in-one reference for every Git command you'll ever need. Wh
 
 ---
 
-## 20. Hooks
+## 20. 🪝 Hooks
 
 Git hooks are scripts that run automatically at certain lifecycle events. They live in `.git/hooks/`.
 
@@ -420,7 +422,7 @@ chmod +x .git/hooks/pre-commit
 
 ---
 
-## 21. Aliases
+## 21. ⚡ Aliases
 
 Speed up your workflow with aliases:
 
@@ -439,11 +441,11 @@ git config --global alias.aliases "config --get-regexp alias"
 
 ---
 
-## 22. Practice Scenario
+## 22. 🧪 Practice Scenario
 
 Below is a hands-on scenario that walks through most Git commands. Run these in your terminal to practice.
 
-### Setup
+### 🏁 Setup
 
 ```bash
 mkdir git-practice && cd git-practice
@@ -452,7 +454,7 @@ git config user.name "Practice User"
 git config user.email "practice@example.com"
 ```
 
-### Stage, Commit, Branch, Merge
+### 🌿 Stage, Commit, Branch, Merge
 
 ```bash
 # Create a file and make the first commit
@@ -481,7 +483,7 @@ git merge --no-ff feature/login -m "Merge feature/login into main"
 git log --oneline --graph --all
 ```
 
-### Stash, Tag, and Remote Simulation
+### 📦 Stash, Tag, and Remote Simulation
 
 ```bash
 # Start new work but need to switch context
@@ -502,7 +504,7 @@ git add auth.py
 git commit -m "Add password hashing TODO"
 ```
 
-### Rebase, Cherry-Pick, and Reset
+### 🔀 Rebase, Cherry-Pick, and Reset
 
 ```bash
 # Create two parallel branches
@@ -533,7 +535,7 @@ git reset    # unstage everything
 git checkout main
 ```
 
-### Diff, Blame, and Bisect
+### 🔍 Diff, Blame, and Bisect
 
 ```bash
 # View diffs
@@ -553,7 +555,7 @@ git bisect good v1.0        # v1.0 was good
 git bisect reset            # end the session
 ```
 
-### Clean Up
+### 🧹 Clean Up
 
 ```bash
 # Create some untracked files
@@ -573,7 +575,7 @@ git log --oneline --graph --all
 
 ---
 
-## Quick Reference Card
+## 🗂️ Quick Reference Card
 
 ```
 Working Dir  ──git add──▶  Staging  ──git commit──▶  Local Repo  ──git push──▶  Remote
@@ -582,22 +584,22 @@ Working Dir  ──git add──▶  Staging  ──git commit──▶  Local R
 
 | I want to... | Command |
 |---------------|---------|
-| Save my work | `git commit -am "msg"` |
-| Undo last commit (keep files) | `git reset --soft HEAD~1` |
-| Undo last commit (lose files) | `git reset --hard HEAD~1` |
-| See what changed | `git diff` |
-| See commit history | `git log --oneline` |
-| Switch branches | `git switch <branch>` |
-| Save work temporarily | `git stash` |
-| Get work back | `git stash pop` |
-| Undo a pushed commit safely | `git revert <commit>` |
-| Find who changed a line | `git blame <file>` |
-| Find which commit broke something | `git bisect start` |
-| Recover something lost | `git reflog` |
+| 💾 Save my work | `git commit -am "msg"` |
+| ↩️ Undo last commit (keep files) | `git reset --soft HEAD~1` |
+| 🗑️ Undo last commit (lose files) | `git reset --hard HEAD~1` |
+| 👀 See what changed | `git diff` |
+| 📜 See commit history | `git log --oneline` |
+| 🔀 Switch branches | `git switch <branch>` |
+| 📦 Save work temporarily | `git stash` |
+| 📤 Get work back | `git stash pop` |
+| 🔙 Undo a pushed commit safely | `git revert <commit>` |
+| 🕵️ Find who changed a line | `git blame <file>` |
+| 🐛 Find which commit broke something | `git bisect start` |
+| 🛟 Recover something lost | `git reflog` |
 
 ---
 
-## 23. Contributing
+## 23. 🤝 Contributing
 
 Contributions are welcome! If you'd like to improve this cheatsheet — fix a typo, add a missing command, or suggest a better example — here's how:
 
@@ -624,7 +626,7 @@ Contributions are welcome! If you'd like to improve this cheatsheet — fix a ty
 
 ---
 
-## 24. Buy Me a Coffee
+## 24. ☕ Buy Me a Coffee
 
 If this cheatsheet saved you time or helped you learn something new, consider buying me a coffee!
 
@@ -634,7 +636,7 @@ If this cheatsheet saved you time or helped you learn something new, consider bu
 
 [https://buymeacoffee.com/connectankush](https://buymeacoffee.com/connectankush)
 
-Your support and feedback are valuable in maintaining and improving this resource.
+Your support and feedback are valuable in maintaining and improving this resource. 🙏
 
 <a href="https://buymeacoffee.com/connectankush">
   <img src="img/bmc-qr-code.png" alt="Buy Me a Coffee QR" width="150">
@@ -642,34 +644,10 @@ Your support and feedback are valuable in maintaining and improving this resourc
 
 ---
 
-## 25. License
+## 25. 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
 
-```
-MIT License
-
-Copyright (c) 2026 Ankush
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
 ---
 
-*Happy Gitting!*
+*Happy Gitting!* 🎉
